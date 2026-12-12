@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_account_journal_form_movimiento_auto" model="ir.ui.view">
+        <field name="name">account.journal.form.yaguven.movimiento.auto</field>
+        <field name="model">account.journal</field>
+        <field name="inherit_id" ref="account.view_account_journal_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='bank_account']//field[@name='loss_account_id']" position="after">
+                <field name="yg_movimiento_auto" invisible="type != 'cash'" groups="account.group_account_manager"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
